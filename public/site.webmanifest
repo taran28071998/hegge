@@ -1,0 +1,16 @@
+{
+  "name": "HEGGEE — Men's & Women's Ready-to-Wear",
+  "short_name": "HEGGEE",
+  "description": "Shop HEGGEE co-ord sets, crisp shirts, waffle knits, cargo joggers, and satin & chiffon nightwear.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/heggee-mark.png",
+      "sizes": "1189x918",
+      "type": "image/png"
+    }
+  ]
+}
